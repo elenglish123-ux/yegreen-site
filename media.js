@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "2rAM_9Y9mIA",
+    "date": "2026-11-29",
+    "youtubeTitle": "예그린 성경통독 333일차 (26.11.29) 로마서 12-14장",
+    "preacher": "",
+    "title": "성경통독 333일차",
+    "passage": "로마서 12-14장"
+   },
+   {
     "videoId": "yvZ2J4ZwsLg",
     "date": "2026-11-28",
     "youtubeTitle": "예그린 성경통독 332일차 (26.11.28) 로마서 10-11장",
@@ -152,17 +160,27 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 314일차",
     "passage": "요한복음 16-17장"
-   },
-   {
-    "videoId": "NoKOGIL0pJI",
-    "date": "2026-11-09",
-    "youtubeTitle": "예그린 성경통독 313일차 (26.11.09) 요한복음 14-15장",
-    "preacher": "",
-    "title": "성경통독 313일차",
-    "passage": "요한복음 14-15장"
    }
   ],
   "sunday": [
+   {
+    "videoId": "_f18cyfFqGA",
+    "date": "2026-11-29",
+    "youtubeTitle": "2026.11.29 \"내 삶을 일으키시는 예수님\" (행9:32-43) 고용진 목사 예그린교회 주일2부예배",
+    "preacher": "고용진 목사",
+    "title": "내 삶을 일으키시는 예수님",
+    "passage": "사도행전 9:32-43",
+    "series": ""
+   },
+   {
+    "videoId": "raNsRuF3gdM",
+    "date": "2026-11-29",
+    "youtubeTitle": "2026.11.29 \"내 삶을 일으키시는 예수님\" (행9:32-43) 고용진 목사 예그린교회 주일2부예배",
+    "preacher": "고용진 목사",
+    "title": "내 삶을 일으키시는 예수님",
+    "passage": "사도행전 9:32-43",
+    "series": ""
+   },
    {
     "videoId": "0meXWjbpxw0",
     "date": "2026-11-22",
