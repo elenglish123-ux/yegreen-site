@@ -2,6 +2,22 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "37rMuIYjHLE",
+    "date": "2026-12-01",
+    "youtubeTitle": "예그린 성경통독 335일차 (26.12.01) 고린도전서 1-4장",
+    "preacher": "",
+    "title": "성경통독 335일차",
+    "passage": "고린도전서 1-4장"
+   },
+   {
+    "videoId": "3wZJkpy_rYA",
+    "date": "2026-11-30",
+    "youtubeTitle": "예그린 성경통독 334일차 (26.11.30) 로마서 15-16장",
+    "preacher": "",
+    "title": "성경통독 334일차",
+    "passage": "로마서 15-16장"
+   },
+   {
     "videoId": "2rAM_9Y9mIA",
     "date": "2026-11-29",
     "youtubeTitle": "예그린 성경통독 333일차 (26.11.29) 로마서 12-14장",
@@ -144,22 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 316일차",
     "passage": "요한복음 20-21장"
-   },
-   {
-    "videoId": "J4cz1E4CtKE",
-    "date": "2026-11-11",
-    "youtubeTitle": "예그린 성경통독 315일차 (26.11.11) 요한복음 18-19장",
-    "preacher": "",
-    "title": "성경통독 315일차",
-    "passage": "요한복음 18-19장"
-   },
-   {
-    "videoId": "g_McxY2Is4w",
-    "date": "2026-11-10",
-    "youtubeTitle": "예그린 성경통독 314일차 (26.11.10) 요한복음 16-17장",
-    "preacher": "",
-    "title": "성경통독 314일차",
-    "passage": "요한복음 16-17장"
    }
   ],
   "sunday": [
@@ -300,6 +300,22 @@ window.MEDIA = {
    }
   ],
   "dawn": [
+   {
+    "videoId": "UJJonNrdQHA",
+    "date": "2026-12-01",
+    "youtubeTitle": "2026.12.01 새벽예배(오바댜 1장-1) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 오바댜 1장-1",
+    "passage": "오바댜 1장-1"
+   },
+   {
+    "videoId": "raNsRuF3gdM",
+    "date": "2026-12-01",
+    "youtubeTitle": "2026.12.01 새벽예배(오바댜 1장-1) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 오바댜 1장-1",
+    "passage": "오바댜 1장-1"
+   },
    {
     "videoId": "2YGqHIHa5rk",
     "date": "2026-11-26",
@@ -443,22 +459,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 호세아 13장",
     "passage": "호세아 13장"
-   },
-   {
-    "videoId": "leSUz5_G0no",
-    "date": "2026-10-29",
-    "youtubeTitle": "2026.10.29 새벽예배(호세아 12장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 호세아 12장",
-    "passage": "호세아 12장"
-   },
-   {
-    "videoId": "cHK_xes46vQ",
-    "date": "2026-10-28",
-    "youtubeTitle": "2026.10.28 새벽예배(호세아 11장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 호세아 11장",
-    "passage": "호세아 11장"
    }
   ],
   "study": [
