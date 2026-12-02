@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "yf8VtJoEE_E",
+    "date": "2026-12-02",
+    "youtubeTitle": "예그린 성경통독 336일차 (26.12.02) 고린도전서 5-7장",
+    "preacher": "",
+    "title": "성경통독 336일차",
+    "passage": "고린도전서 5-7장"
+   },
+   {
     "videoId": "37rMuIYjHLE",
     "date": "2026-12-01",
     "youtubeTitle": "예그린 성경통독 335일차 (26.12.01) 고린도전서 1-4장",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 317일차",
     "passage": "사도행전 1-2장"
-   },
-   {
-    "videoId": "8EltVZpqcB4",
-    "date": "2026-11-12",
-    "youtubeTitle": "예그린 성경통독 316일차 (26.11.12) 요한복음 20-21장",
-    "preacher": "",
-    "title": "성경통독 316일차",
-    "passage": "요한복음 20-21장"
    }
   ],
   "sunday": [
@@ -300,6 +300,22 @@ window.MEDIA = {
    }
   ],
   "dawn": [
+   {
+    "videoId": "e46x6_YiMjM",
+    "date": "2026-12-02",
+    "youtubeTitle": "2026.12.02 새벽예배(오바댜 1장-2) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 오바댜 1장-2",
+    "passage": "오바댜 1장-2"
+   },
+   {
+    "videoId": "353KfsXdve4",
+    "date": "2026-12-02",
+    "youtubeTitle": "2026.12.02 새벽예배(오바댜 1장-2) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 오바댜 1장-2",
+    "passage": "오바댜 1장-2"
+   },
    {
     "videoId": "UJJonNrdQHA",
     "date": "2026-12-01",
@@ -443,22 +459,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 요엘 1장",
     "passage": "요엘 1장"
-   },
-   {
-    "videoId": "24_tSy0xvmY",
-    "date": "2026-11-03",
-    "youtubeTitle": "2026.11.03 새벽예배(호세아 14장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 호세아 14장",
-    "passage": "호세아 14장"
-   },
-   {
-    "videoId": "rdOlpbr2Dxg",
-    "date": "2026-10-30",
-    "youtubeTitle": "2026.10.30 새벽예배(호세아 13장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 호세아 13장",
-    "passage": "호세아 13장"
    }
   ],
   "study": [
