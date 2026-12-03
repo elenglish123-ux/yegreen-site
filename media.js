@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "rRCUzGf_f0M",
+    "date": "2026-12-03",
+    "youtubeTitle": "예그린 성경통독 337일차 (26.12.03) 고린도전서 8-11장",
+    "preacher": "",
+    "title": "성경통독 337일차",
+    "passage": "고린도전서 8-11장"
+   },
+   {
     "videoId": "yf8VtJoEE_E",
     "date": "2026-12-02",
     "youtubeTitle": "예그린 성경통독 336일차 (26.12.02) 고린도전서 5-7장",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 318일차",
     "passage": "사도행전 3-5장"
-   },
-   {
-    "videoId": "rcvjzLLnhy0",
-    "date": "2026-11-13",
-    "youtubeTitle": "예그린 성경통독 317일차 (26.11.13) 사도행전 1-2장",
-    "preacher": "",
-    "title": "성경통독 317일차",
-    "passage": "사도행전 1-2장"
    }
   ],
   "sunday": [
@@ -300,6 +300,14 @@ window.MEDIA = {
    }
   ],
   "dawn": [
+   {
+    "videoId": "I-_mwzo38pw",
+    "date": "2026-12-03",
+    "youtubeTitle": "2026.12.03 새벽예배(오바댜 1장-3) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 오바댜 1장-3",
+    "passage": "오바댜 1장-3"
+   },
    {
     "videoId": "e46x6_YiMjM",
     "date": "2026-12-02",
@@ -451,17 +459,17 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 요엘 2장-1",
     "passage": "요엘 2장-1"
-   },
-   {
-    "videoId": "ZWQVEBYi16g",
-    "date": "2026-11-04",
-    "youtubeTitle": "2026.11.04 새벽예배(요엘 1장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 요엘 1장",
-    "passage": "요엘 1장"
    }
   ],
   "study": [
+   {
+    "videoId": "e46x6_YiMjM",
+    "date": "2026-12-02",
+    "youtubeTitle": "예그린 성경공부 41주 [요한계시록2] 2026.12.02",
+    "preacher": "",
+    "title": "성경공부 41주",
+    "passage": "요한계시록2"
+   },
    {
     "videoId": "R9rq1O1hbd0",
     "date": "2026-11-25",
