@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "JQVLnOFeFK8",
+    "date": "2026-12-05",
+    "youtubeTitle": "예그린 성경통독 339일차 (26.12.05) 고린도전서 15-16장",
+    "preacher": "",
+    "title": "성경통독 339일차",
+    "passage": "고린도전서 15-16장"
+   },
+   {
     "videoId": "OlJ-TVUh-Vo",
     "date": "2026-12-04",
     "youtubeTitle": "예그린 성경통독 338일차 (26.12.04) 고린도전서 12-14장",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 320일차",
     "passage": "사도행전 9-10장"
-   },
-   {
-    "videoId": "NbgQ3GLVVW8",
-    "date": "2026-11-15",
-    "youtubeTitle": "예그린 성경통독 319일차 (26.11.15) 사도행전 6-8장",
-    "preacher": "",
-    "title": "성경통독 319일차",
-    "passage": "사도행전 6-8장"
    }
   ],
   "sunday": [
