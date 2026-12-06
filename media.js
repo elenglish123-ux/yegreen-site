@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "z1rSQnpucLc",
+    "date": "2026-12-06",
+    "youtubeTitle": "예그린 성경통독 340일차 (26.12.06) 고린도후서 1-5장",
+    "preacher": "",
+    "title": "성경통독 340일차",
+    "passage": "고린도후서 1-5장"
+   },
+   {
     "videoId": "JQVLnOFeFK8",
     "date": "2026-12-05",
     "youtubeTitle": "예그린 성경통독 339일차 (26.12.05) 고린도전서 15-16장",
@@ -152,17 +160,18 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 321일차",
     "passage": "사도행전 11-13장"
-   },
-   {
-    "videoId": "hbZaxWgWbGM",
-    "date": "2026-11-16",
-    "youtubeTitle": "예그린 성경통독 320일차 (26.11.16) 사도행전 9-10장",
-    "preacher": "",
-    "title": "성경통독 320일차",
-    "passage": "사도행전 9-10장"
    }
   ],
   "sunday": [
+   {
+    "videoId": "DPjU3utrY5Y",
+    "date": "2026-12-06",
+    "youtubeTitle": "2026.12.06 \"예수님을 불편하게 하는 것들\" (막10:13-16) 고용진 목사 예그린교회 주일2부예배",
+    "preacher": "고용진 목사",
+    "title": "예수님을 불편하게 하는 것들",
+    "passage": "마가복음 10:13-16",
+    "series": ""
+   },
    {
     "videoId": "_f18cyfFqGA",
     "date": "2026-11-29",
