@@ -2,6 +2,22 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "UxbNFMn8Q7M",
+    "date": "2026-12-08",
+    "youtubeTitle": "예그린 성경통독 342일차 (26.12.08) 고린도후서 11-13장",
+    "preacher": "",
+    "title": "성경통독 342일차",
+    "passage": "고린도후서 11-13장"
+   },
+   {
+    "videoId": "kD2sSIjdEPk",
+    "date": "2026-12-07",
+    "youtubeTitle": "예그린 성경통독 341일차 (26.12.07) 고린도후서 6-10장",
+    "preacher": "",
+    "title": "성경통독 341일차",
+    "passage": "고린도후서 6-10장"
+   },
+   {
     "videoId": "z1rSQnpucLc",
     "date": "2026-12-06",
     "youtubeTitle": "예그린 성경통독 340일차 (26.12.06) 고린도후서 1-5장",
@@ -144,22 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 323일차",
     "passage": "사도행전 16-17장"
-   },
-   {
-    "videoId": "5KApFNlEt4Q",
-    "date": "2026-11-18",
-    "youtubeTitle": "예그린 성경통독 322일차 (26.11.18) 사도행전 14-15장",
-    "preacher": "",
-    "title": "성경통독 322일차",
-    "passage": "사도행전 14-15장"
-   },
-   {
-    "videoId": "SMt9cNz7Z_g",
-    "date": "2026-11-17",
-    "youtubeTitle": "예그린 성경통독 321일차 (26.11.17) 사도행전 11-13장",
-    "preacher": "",
-    "title": "성경통독 321일차",
-    "passage": "사도행전 11-13장"
    }
   ],
   "sunday": [
@@ -309,6 +309,14 @@ window.MEDIA = {
    }
   ],
   "dawn": [
+   {
+    "videoId": "6KAXTOPZ0es",
+    "date": "2026-12-08",
+    "youtubeTitle": "2026.12.08 새벽예배(요엘 1장-2) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 요엘 1장-2",
+    "passage": "요엘 1장-2"
+   },
    {
     "videoId": "WSp641aEmzQ",
     "date": "2026-12-04",
@@ -460,14 +468,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 요엘 3장",
     "passage": "요엘 3장"
-   },
-   {
-    "videoId": "wEdy5w1N66E",
-    "date": "2026-11-06",
-    "youtubeTitle": "2026.11.06 새벽예배(요엘 2장-2) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 요엘 2장-2",
-    "passage": "요엘 2장-2"
    }
   ],
   "study": [
