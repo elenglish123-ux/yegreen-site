@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "5MD8yMAj1uU",
+    "date": "2026-12-09",
+    "youtubeTitle": "예그린 성경통독 343일차 (26.12.09) 갈라디아서 1-3장",
+    "preacher": "",
+    "title": "성경통독 343일차",
+    "passage": "갈라디아서 1-3장"
+   },
+   {
     "videoId": "UxbNFMn8Q7M",
     "date": "2026-12-08",
     "youtubeTitle": "예그린 성경통독 342일차 (26.12.08) 고린도후서 11-13장",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 324일차",
     "passage": "사도행전 18-19장"
-   },
-   {
-    "videoId": "5yJ8Llbycik",
-    "date": "2026-11-19",
-    "youtubeTitle": "예그린 성경통독 323일차 (26.11.19) 사도행전 16-17장",
-    "preacher": "",
-    "title": "성경통독 323일차",
-    "passage": "사도행전 16-17장"
    }
   ],
   "sunday": [
@@ -309,6 +309,14 @@ window.MEDIA = {
    }
   ],
   "dawn": [
+   {
+    "videoId": "fQ65c1PGuJU",
+    "date": "2026-12-09",
+    "youtubeTitle": "2026.12.09 새벽예배(요엘 2장) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 요엘 2장",
+    "passage": "요엘 2장"
+   },
    {
     "videoId": "6KAXTOPZ0es",
     "date": "2026-12-08",
@@ -460,14 +468,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 아모스 1장",
     "passage": "아모스 1장"
-   },
-   {
-    "videoId": "YO0TPjs7s-Q",
-    "date": "2026-11-10",
-    "youtubeTitle": "2026.11.10 새벽예배(요엘 3장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 요엘 3장",
-    "passage": "요엘 3장"
    }
   ],
   "study": [
