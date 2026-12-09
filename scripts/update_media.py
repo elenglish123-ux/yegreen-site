@@ -30,6 +30,7 @@ KINDS = [
     ("dawn", "새벽예배"),
     ("reading", "성경통독"),
     ("study", "성경공부"),
+    ("friday", "금요성령집회"),   # 앱·홈페이지에서는 「금요철야」 (나연 2026-12-10)
 ]
 
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
@@ -75,7 +76,7 @@ def parse(kind, title, video_id, published):
     preacher = re.search(r"([가-힣]{2,4}\s*(?:목사|전도사|선교사))", title)
     item["preacher"] = preacher.group(1) if preacher else ""
 
-    if kind == "sunday":
+    if kind in ("sunday", "friday"):
         name = re.search(r"[\"“]([^\"”]+)[\"”]", title)
         passage = re.search(r"\(([^)]*\d[^)]*)\)", title)
         series = re.search(r"\[([^\]]+)\]", title)

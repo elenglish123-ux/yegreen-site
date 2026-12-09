@@ -38,7 +38,7 @@
 
   // 말씀 영상 (media.js가 매일 자동 갱신)
   var LISTS = (window.MEDIA && window.MEDIA.lists) || {};
-  var KIND_NAME = { sunday: '주일설교', dawn: '새벽예배', reading: '성경통독', study: '성경공부' };
+  var KIND_NAME = { sunday: '주일설교', dawn: '새벽예배', reading: '성경통독', study: '성경공부', friday: '금요철야' };
 
   function koDate(s) {
     var d = s.split('-');

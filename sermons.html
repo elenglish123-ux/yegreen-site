@@ -42,7 +42,7 @@
 <script>
   (function () {
     var Y = window.Yegreen, L = Y.lists;
-    var kinds = ['sunday', 'dawn', 'reading', 'study'].filter(function (k) { return L[k] && L[k].length; });
+    var kinds = ['sunday', 'dawn', 'reading', 'study', 'friday'].filter(function (k) { return L[k] && L[k].length; });
     var want = new URLSearchParams(location.search).get('v');
     var current = kinds[0];
     kinds.forEach(function (k) { if (L[k].some(function (i) { return i.videoId === want; })) current = k; });
