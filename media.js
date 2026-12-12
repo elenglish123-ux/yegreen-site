@@ -2,6 +2,22 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "cl7oSZY-P_M",
+    "date": "2026-12-12",
+    "youtubeTitle": "예그린 성경통독 346일차 (26.12.12) 빌립보서",
+    "preacher": "",
+    "title": "성경통독 346일차",
+    "passage": "빌립보서"
+   },
+   {
+    "videoId": "X7I_uRfNyL0",
+    "date": "2026-12-11",
+    "youtubeTitle": "예그린 성경통독 345일차 (26.12.11) 에베소서",
+    "preacher": "",
+    "title": "성경통독 345일차",
+    "passage": "에베소서"
+   },
+   {
     "videoId": "QvHu4_6nfvw",
     "date": "2026-12-10",
     "youtubeTitle": "예그린 성경통독 344일차 (26.12.10) 갈라디아서 4-6장",
@@ -144,22 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 327일차",
     "passage": "사도행전 25-26장"
-   },
-   {
-    "videoId": "ZICU9Dxis6E",
-    "date": "2026-11-22",
-    "youtubeTitle": "예그린 성경통독 326일차 (26.11.22) 사도행전 22-24장",
-    "preacher": "",
-    "title": "성경통독 326일차",
-    "passage": "사도행전 22-24장"
-   },
-   {
-    "videoId": "IiZDpNxpYC8",
-    "date": "2026-11-21",
-    "youtubeTitle": "예그린 성경통독 325일차 (26.11.21) 사도행전 20-21장",
-    "preacher": "",
-    "title": "성경통독 325일차",
-    "passage": "사도행전 20-21장"
    }
   ],
   "sunday": [
@@ -529,6 +529,15 @@ window.MEDIA = {
    }
   ],
   "friday": [
+   {
+    "videoId": "TJba0ccTOZM",
+    "date": "2026-12-11",
+    "youtubeTitle": "\"성령이 기름 부으시는 사람2\"(삼하21:15-22) 고용진 목사 예그린교회 금요성령집회 2026.12.11",
+    "preacher": "고용진 목사",
+    "title": "성령이 기름 부으시는 사람2",
+    "passage": "사무엘하 21:15-22",
+    "series": ""
+   },
    {
     "videoId": "SYy_TxIPtcQ",
     "date": "2026-12-04",
