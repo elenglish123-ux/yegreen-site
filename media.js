@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "3n3czB45Zds",
+    "date": "2026-12-14",
+    "youtubeTitle": "예그린 성경통독 348일차 (26.12.14) 데살로니가전서",
+    "preacher": "",
+    "title": "성경통독 348일차",
+    "passage": "데살로니가전서"
+   },
+   {
     "videoId": "cl7oSZY-P_M",
     "date": "2026-12-12",
     "youtubeTitle": "예그린 성경통독 346일차 (26.12.12) 빌립보서",
@@ -152,17 +160,18 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 328일차",
     "passage": "사도행전 27-28장"
-   },
-   {
-    "videoId": "HBoaDgqH5LE",
-    "date": "2026-11-23",
-    "youtubeTitle": "예그린 성경통독 327일차 (26.11.23) 사도행전 25-26장",
-    "preacher": "",
-    "title": "성경통독 327일차",
-    "passage": "사도행전 25-26장"
    }
   ],
   "sunday": [
+   {
+    "videoId": "MTOFMwNhpWM",
+    "date": "2026-12-13",
+    "youtubeTitle": "2026.12.13 \"불쌍히 여기시는 예수님\" (막8:1-10) 고용진 목사 예그린교회 주일2부예배",
+    "preacher": "고용진 목사",
+    "title": "불쌍히 여기시는 예수님",
+    "passage": "마가복음 8:1-10",
+    "series": ""
+   },
    {
     "videoId": "DPjU3utrY5Y",
     "date": "2026-12-06",
