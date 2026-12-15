@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "x7GUjFkvv50",
+    "date": "2026-12-15",
+    "youtubeTitle": "예그린 성경통독 349일차 (26.12.15) 데살로니가후서",
+    "preacher": "",
+    "title": "성경통독 349일차",
+    "passage": "데살로니가후서"
+   },
+   {
     "videoId": "3n3czB45Zds",
     "date": "2026-12-14",
     "youtubeTitle": "예그린 성경통독 348일차 (26.12.14) 데살로니가전서",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 329일차",
     "passage": "로마서 1-2장"
-   },
-   {
-    "videoId": "ELaPsvsXJ5s",
-    "date": "2026-11-24",
-    "youtubeTitle": "예그린 성경통독 328일차 (26.11.24) 사도행전 27-28장",
-    "preacher": "",
-    "title": "성경통독 328일차",
-    "passage": "사도행전 27-28장"
    }
   ],
   "sunday": [
@@ -319,6 +319,14 @@ window.MEDIA = {
   ],
   "dawn": [
    {
+    "videoId": "MWDIBJj8Fgw",
+    "date": "2026-12-15",
+    "youtubeTitle": "2026.12.15 새벽예배(미가 1장) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 미가 1장",
+    "passage": "미가 1장"
+   },
+   {
     "videoId": "yAGzLcglqMY",
     "date": "2026-12-10",
     "youtubeTitle": "2026.12.10 새벽예배(요나 3장) 고용진 목사 예그린교회",
@@ -464,14 +472,6 @@ window.MEDIA = {
    },
    {
     "videoId": "7usXO70HSiU",
-    "date": "2026-11-13",
-    "youtubeTitle": "2026.11.13 새벽예배(아모스 3장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 아모스 3장",
-    "passage": "아모스 3장"
-   },
-   {
-    "videoId": "XVqk23d_j-s",
     "date": "2026-11-13",
     "youtubeTitle": "2026.11.13 새벽예배(아모스 3장) 고용진 목사 예그린교회",
     "preacher": "고용진 목사",
