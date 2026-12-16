@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "FWnrMpBsUB4",
+    "date": "2026-12-16",
+    "youtubeTitle": "예그린 성경통독 350일차 (26.12.16) 디모데전서(업로드가 안됐었네요)",
+    "preacher": "",
+    "title": "성경통독 350일차",
+    "passage": "디모데전서(업로드가 안됐었네요)"
+   },
+   {
     "videoId": "x7GUjFkvv50",
     "date": "2026-12-15",
     "youtubeTitle": "예그린 성경통독 349일차 (26.12.15) 데살로니가후서",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 330일차",
     "passage": "로마서 3-6장"
-   },
-   {
-    "videoId": "LXmKPXQAInI",
-    "date": "2026-11-25",
-    "youtubeTitle": "예그린 성경통독 329일차 (26.11.25) 로마서 1-2장",
-    "preacher": "",
-    "title": "성경통독 329일차",
-    "passage": "로마서 1-2장"
    }
   ],
   "sunday": [
