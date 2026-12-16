@@ -319,6 +319,14 @@ window.MEDIA = {
   ],
   "dawn": [
    {
+    "videoId": "FwRjoeLiOv8",
+    "date": "2026-12-16",
+    "youtubeTitle": "2026.12.16 새벽예배(미가 2장) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 미가 2장",
+    "passage": "미가 2장"
+   },
+   {
     "videoId": "MWDIBJj8Fgw",
     "date": "2026-12-15",
     "youtubeTitle": "2026.12.15 새벽예배(미가 1장) 고용진 목사 예그린교회",
@@ -469,14 +477,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 아모스 4장",
     "passage": "아모스 4장"
-   },
-   {
-    "videoId": "7usXO70HSiU",
-    "date": "2026-11-13",
-    "youtubeTitle": "2026.11.13 새벽예배(아모스 3장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 아모스 3장",
-    "passage": "아모스 3장"
    }
   ],
   "study": [
