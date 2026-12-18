@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "vX0yfvQ7wVU",
+    "date": "2026-12-18",
+    "youtubeTitle": "예그린 성경통독 352일차 (26.12.18) 디도서, 빌레몬서",
+    "preacher": "",
+    "title": "성경통독 352일차",
+    "passage": "디도서, 빌레몬서"
+   },
+   {
     "videoId": "BG7k5B2liMg",
     "date": "2026-12-17",
     "youtubeTitle": "예그린 성경통독 351일차 (26.12.17) 디모데후서",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 332일차",
     "passage": "로마서 10-11장"
-   },
-   {
-    "videoId": "EJ7SfdrjfMA",
-    "date": "2026-11-27",
-    "youtubeTitle": "예그린 성경통독 331일차 (26.11.27) 로마서 7-9장",
-    "preacher": "",
-    "title": "성경통독 331일차",
-    "passage": "로마서 7-9장"
    }
   ],
   "sunday": [
@@ -529,6 +529,15 @@ window.MEDIA = {
    }
   ],
   "friday": [
+   {
+    "videoId": "l5r_Z2wjP9g",
+    "date": "2026-12-18",
+    "youtubeTitle": "\"기름부음 받은 자에게 나타나는 능력\"(열왕기하 2장) 고용진 목사 예그린교회 금요성령집회 2026.12.18",
+    "preacher": "고용진 목사",
+    "title": "기름부음 받은 자에게 나타나는 능력",
+    "passage": "열왕기하 2장",
+    "series": ""
+   },
    {
     "videoId": "TJba0ccTOZM",
     "date": "2026-12-11",
