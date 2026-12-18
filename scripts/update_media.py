@@ -166,6 +166,11 @@ def main():
         kind = kind_of(title)
         if not kind:
             continue
+        # 제목이 바뀌어 종류가 달라진 영상은 옛 목록에서 뺌 (2026-12-18 11/29 주일설교 중복)
+        for other, olist in lists.items():
+            if other != kind and any(i["videoId"] == vid for i in olist):
+                lists[other] = [i for i in olist if i["videoId"] != vid]
+                changed = True
         items = lists.setdefault(kind, [])
         if any(i["videoId"] == vid for i in items):
             continue
