@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "yo6FNZv9wI4",
+    "date": "2026-12-19",
+    "youtubeTitle": "예그린 성경통독 353일차 (26.12.19) 히브리서1-6장",
+    "preacher": "",
+    "title": "성경통독 353일차",
+    "passage": "히브리서1-6장"
+   },
+   {
     "videoId": "vX0yfvQ7wVU",
     "date": "2026-12-18",
     "youtubeTitle": "예그린 성경통독 352일차 (26.12.18) 디도서, 빌레몬서",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 333일차",
     "passage": "로마서 12-14장"
-   },
-   {
-    "videoId": "yvZ2J4ZwsLg",
-    "date": "2026-11-28",
-    "youtubeTitle": "예그린 성경통독 332일차 (26.11.28) 로마서 10-11장",
-    "preacher": "",
-    "title": "성경통독 332일차",
-    "passage": "로마서 10-11장"
    }
   ],
   "sunday": [
