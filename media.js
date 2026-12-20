@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "hBZ-Wamowx0",
+    "date": "2026-12-20",
+    "youtubeTitle": "예그린 성경통독 354일차 (26.12.20) 히브리서 7-10장",
+    "preacher": "",
+    "title": "성경통독 354일차",
+    "passage": "히브리서 7-10장"
+   },
+   {
     "videoId": "yo6FNZv9wI4",
     "date": "2026-12-19",
     "youtubeTitle": "예그린 성경통독 353일차 (26.12.19) 히브리서1-6장",
@@ -152,17 +160,18 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 334일차",
     "passage": "로마서 15-16장"
-   },
-   {
-    "videoId": "2rAM_9Y9mIA",
-    "date": "2026-11-29",
-    "youtubeTitle": "예그린 성경통독 333일차 (26.11.29) 로마서 12-14장",
-    "preacher": "",
-    "title": "성경통독 333일차",
-    "passage": "로마서 12-14장"
    }
   ],
   "sunday": [
+   {
+    "videoId": "fzq7gVxzKho",
+    "date": "2026-12-20",
+    "youtubeTitle": "2026.12.20 \"예상하지 못한 방법으로 오시는 예수님\" (눅2:1-12) 고용진 목사 예그린교회 주일2부예배",
+    "preacher": "고용진 목사",
+    "title": "예상하지 못한 방법으로 오시는 예수님",
+    "passage": "누가복음 2:1-12",
+    "series": ""
+   },
    {
     "videoId": "MTOFMwNhpWM",
     "date": "2026-12-13",
