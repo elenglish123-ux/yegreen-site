@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "CgVEqqT3IqU",
+    "date": "2026-12-21",
+    "youtubeTitle": "예그린 성경통독 355일차 (26.12.21) 히브리서 11-13장",
+    "preacher": "",
+    "title": "성경통독 355일차",
+    "passage": "히브리서 11-13장"
+   },
+   {
     "videoId": "hBZ-Wamowx0",
     "date": "2026-12-20",
     "youtubeTitle": "예그린 성경통독 354일차 (26.12.20) 히브리서 7-10장",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 335일차",
     "passage": "고린도전서 1-4장"
-   },
-   {
-    "videoId": "3wZJkpy_rYA",
-    "date": "2026-11-30",
-    "youtubeTitle": "예그린 성경통독 334일차 (26.11.30) 로마서 15-16장",
-    "preacher": "",
-    "title": "성경통독 334일차",
-    "passage": "로마서 15-16장"
    }
   ],
   "sunday": [
