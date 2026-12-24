@@ -2,6 +2,14 @@ window.MEDIA = {
  "lists": {
   "reading": [
    {
+    "videoId": "umAQQKWhUOw",
+    "date": "2026-12-24",
+    "youtubeTitle": "예그린 성경통독 358일차 (26.12.24) 베드로후서",
+    "preacher": "",
+    "title": "성경통독 358일차",
+    "passage": "베드로후서"
+   },
+   {
     "videoId": "eq4AdUaRndk",
     "date": "2026-12-23",
     "youtubeTitle": "예그린 성경통독 357일차 (26.12.23) 베드로전서",
@@ -152,14 +160,6 @@ window.MEDIA = {
     "preacher": "",
     "title": "성경통독 338일차",
     "passage": "고린도전서 12-14장"
-   },
-   {
-    "videoId": "rRCUzGf_f0M",
-    "date": "2026-12-03",
-    "youtubeTitle": "예그린 성경통독 337일차 (26.12.03) 고린도전서 8-11장",
-    "preacher": "",
-    "title": "성경통독 337일차",
-    "passage": "고린도전서 8-11장"
    }
   ],
   "sunday": [
@@ -319,6 +319,14 @@ window.MEDIA = {
   ],
   "dawn": [
    {
+    "videoId": "WCgSpQnfzng",
+    "date": "2026-12-24",
+    "youtubeTitle": "2026.12.24 새벽예배(미가7장-1) 고용진 목사 예그린교회",
+    "preacher": "고용진 목사",
+    "title": "새벽예배 · 미가7장-1",
+    "passage": "미가7장-1"
+   },
+   {
     "videoId": "ug6gntkGLv0",
     "date": "2026-12-23",
     "youtubeTitle": "2026.12.23 새벽예배(미가 6장) 고용진 목사 예그린교회",
@@ -469,14 +477,6 @@ window.MEDIA = {
     "preacher": "고용진 목사",
     "title": "새벽예배 · 아모스 7장",
     "passage": "아모스 7장"
-   },
-   {
-    "videoId": "oz1cEHqcmy0",
-    "date": "2026-11-24",
-    "youtubeTitle": "2026.11.24 새벽예배(아모스 6장) 고용진 목사 예그린교회",
-    "preacher": "고용진 목사",
-    "title": "새벽예배 · 아모스 6장",
-    "passage": "아모스 6장"
    }
   ],
   "study": [
