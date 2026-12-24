@@ -279,6 +279,17 @@ select { width: 100%; border: 1px solid #d8d1c2; border-radius: 7px; padding: 7p
 .fit.t1 { line-height: 1.42; } .fit.t1 .hd { margin-bottom: .6em; } .fit.t1 .news { margin-bottom: .28em; } .fit.t1 .st { margin-top: .7em; } .fit.t1 .st:first-child { margin-top: 0; } .fit.t1 .sum { margin: .4em 0; }
 .fit.t2 .bd { display: flex; flex-wrap: wrap; column-gap: 1.1em; }
 .fit.t3 .news.one { grid-template-columns: 1.8em auto 1fr; } .fit.t3 .news.one .bd { grid-column: 3; padding-left: .3em; }
+/* 면마다 글씨 크기·줄 간격 직접 조절 (2026-12-24) */
+.fit.mlh { line-height: var(--lh); }
+.adjrow + .page { margin-bottom: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+.adjrow { display: grid; align-items: end; grid-template-columns: 1fr 1fr; margin: 0 0 10px; }
+.adj { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 9px; padding: 0 4px; font-size: 14px; color: var(--muted); }
+.adj .g { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.adj button { border: 1px solid #cfc8bb; background: #fff; color: var(--g); border-radius: 7px; height: 32px; min-width: 30px; padding: 0 7px; font: inherit; font-weight: 800; cursor: pointer; }
+.adj button:hover { background: var(--gl); }
+.adj b { display: inline-block; min-width: 2.7em; text-align: center; color: var(--ink); }
+.adj button.auto { font-weight: 700; font-size: 14px; } .adj button.auto:disabled { opacity: .45; cursor: default; background: #fff; }
+@media print { .adjrow { display: none !important; } }
 </style>
 </head>
 <body>
@@ -309,11 +320,13 @@ select { width: 100%; border: 1px solid #d8d1c2; border-radius: 7px; padding: 7p
     <div class="stage" id="stage">
       <div id="zwrap"><div class="zoomer" id="zoomer">
         <div class="plabel">1면 · 바깥쪽 (왼쪽: 뒷면 / 오른쪽: 앞표지)</div>
+        <div class="adjrow"><div class="adj" data-p="fBack"></div><div class="adj" data-p="fCover"></div></div>
         <section class="page" id="p1">
           <div class="panel back"><div class="fit" id="fBack"></div></div>
           <div class="panel cover"><div class="fit" id="fCover"></div></div>
         </section>
         <div class="plabel">2면 · 안쪽 (펼쳤을 때)</div>
+        <div class="adjrow"><div class="adj" data-p="fWorship"></div><div class="adj" data-p="fNews"></div></div>
         <section class="page" id="p2">
           <div class="panel"><div class="fit" id="fWorship"></div></div>
           <div class="panel"><div class="fit" id="fNews"></div></div>
@@ -383,6 +396,8 @@ select { width: 100%; border: 1px solid #d8d1c2; border-radius: 7px; padding: 7p
     <li><b>디자인</b> 칸에서 색(숲·하늘·클래식·노을)과 표지 모양(그림/글씨)을 고릅니다.</li>
     <li>절기 주일(대림절·성탄절·신년·사순절·부활절·성령강림절·맥추감사·추수감사)에는 날짜를 보고 색과 표지 그림이 <b>자동으로</b> 바뀝니다. 절기가 끝나면 평소 디자인으로 돌아옵니다. 추수감사주일이 셋째 주인지 넷째 주인지는 디자인 칸에서 정해 주세요.</li>
   </ul>
+  <h3>글씨 크기 · 줄 간격</h3>
+  <p>주보 그림 바로 위의 <b>− +</b> 버튼으로 면마다 글씨 크기, 줄 간격, 소식 사이 여백을 바꿀 수 있어요. 가만히 두면 프로그램이 들어가는 가장 큰 글씨로 맞추고, <b>자동으로</b>를 누르면 언제든 처음으로 돌아와요. 글이 잘릴 만큼은 커지지 않아요.</p>
   <h3>글 쓰는 규칙</h3>
   <ul>
     <li>줄 맨 앞에 <code>-</code>를 쓰면 점이 붙은 목록이 됩니다.</li>
@@ -445,7 +460,7 @@ const PAIRS = [['#2b86c5', '#7ab648', '#1f4a37'], ['#1f4a37', '#a9823c', '#1f4a3
 const DENOMS = ['기독교대한감리회', '대한예수교장로회(통합)', '대한예수교장로회(합동)', '대한예수교장로회(고신)', '대한예수교장로회(합신)', '대한예수교장로회(백석)', '한국기독교장로회', '기독교대한성결교회', '예수교대한성결교회', '기독교한국침례회', '기독교대한하나님의성회', '대한기독교나사렛성결회', '대한성공회', '기독교한국루터회', '구세군', '독립교회'];
 
 const DEFAULT = {
-  design: { theme: 'forest', cover: 'art', season: 'auto' },
+  design: { theme: 'forest', cover: 'art', season: 'auto', adj: {} },
   church: { name: '예그린교회', slogan: '예수님을 그리워하는 교회', denom: '기독교대한감리회', denomImg: '' },
   brand: { mode: 'make', symbol: 'yegrin', c1: '#2b86c5', c2: '#7ab648', ink: '#1f4a37', font: 'serif', layout: 'side', image: '' },
   date: '2026-11-01',
@@ -793,17 +808,51 @@ function spread(el) {   // 소식 아래에 남는 자리를 소식 사이 여�
   const em = parseFloat(getComputedStyle(el).fontSize), add = Math.min((g.offsetHeight - em * .5) / n.length, em * .9);
   if (add > 0) n.forEach(x => { x.style.marginBottom = parseFloat(getComputedStyle(x).marginBottom) + add + 'px'; });
 }
-function fit(el) {   // 들어가는 가장 큰 글씨를 찾음. 같은 크기면 덜 빽빽한 모양(t 작은 쪽)
-  const max = { fNews: 1.1, fBack: 1.1, fWorship: 1.1 }[el.id] || 1, modes = { fNews: 3, fBack: 1, fWorship: 1 }[el.id] || 0;
+/* 면마다 직접 고른 값: { s: 글씨 배율, l: 줄 간격, g: 소식 사이 여백(em) }. 없으면 자동 */
+const adjOf = id => { const d = S.design; if (!d.adj || typeof d.adj !== 'object') d.adj = {}; return d.adj[id] || (d.adj[id] = {}); };
+function fit(el) {   // 들어가는 가장 큰 글씨를 찾음(직접 고른 크기가 있으면 그 크기까지만). 같은 크기면 덜 빽빽한 모양(t 작은 쪽)
+  const a = adjOf(el.id), max = a.s || { fNews: 1.1, fBack: 1.1, fWorship: 1.1 }[el.id] || 1, modes = { fNews: 3, fBack: 1, fWorship: 1 }[el.id] || 0;
+  el.classList.toggle('mlh', !!a.l); el.style.setProperty('--lh', a.l || '');
+  if (a.g != null) el.querySelectorAll('.news').forEach(x => { x.style.marginBottom = a.g + 'em'; });
   for (let s = max; s > 0.61; s = +(s - 0.02).toFixed(2)) {
     el.style.setProperty('--s', s);
     for (let t = 0; t <= modes; t++) {
       for (const k of [1, 2, 3]) el.classList.toggle('t' + k, t >= k);
-      if (el.scrollHeight <= el.clientHeight + 1) { spread(el); return s; }
+      if (el.scrollHeight <= el.clientHeight + 1) { if (a.g == null) spread(el); return s; }
     }
   }
   return 0.62;
 }
+const lhOf = el => parseFloat(getComputedStyle(el).lineHeight) / parseFloat(getComputedStyle(el).fontSize);
+const gapOf = el => { const n = el.querySelector('.news'); return n ? parseFloat(getComputedStyle(n).marginBottom) / parseFloat(getComputedStyle(el).fontSize) : 0; };
+function drawAdj() {
+  document.querySelectorAll('.adj').forEach(box => {
+    const id = box.dataset.p, el = document.getElementById(id), a = adjOf(id);
+    const g = (k, name, v) => `<span class="g">${name} <button data-k="${k}" data-d="-1" title="${name} 줄이기">−</button><b>${v}</b><button data-k="${k}" data-d="1" title="${name} 키우기">+</button></span>`;
+    box.innerHTML = g('s', '글씨', Math.round(parseFloat(el.style.getPropertyValue('--s')) * 100) + '%')
+      + (id === 'fCover' ? '' : g('l', '줄 간격', lhOf(el).toFixed(2)))
+      + (id === 'fNews' ? g('g', '소식 사이', gapOf(el).toFixed(1)) : '')
+      + `<button class="auto" data-k="auto" ${a.s || a.l || a.g != null ? '' : 'disabled'}>자동으로</button>`;
+  });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.adj button'); if (!b) return;
+  const id = b.closest('.adj').dataset.p, el = document.getElementById(id), k = b.dataset.k, d = +b.dataset.d, a = adjOf(id);
+  const s0 = parseFloat(el.style.getPropertyValue('--s'));
+  if (k === 'auto') { S.design.adj[id] = {}; render(); save(); return; }
+  if (k === 's') {
+    a.s = Math.min(1.5, Math.max(0.64, +(s0 + d * 0.02).toFixed(2))); render();
+    const s = parseFloat(el.style.getPropertyValue('--s')); a.s = s;
+    if (d > 0 && s <= s0) toast(`지금이 가장 큰 크기예요. 더 키우면 글이 잘려요.${id === 'fCover' ? '' : ' 줄 간격을 좁히거나 글을 줄이면 더 커져요.'}`);
+  } else {
+    if (k === 'l') a.l = Math.min(2.2, Math.max(1.2, +(Math.round(lhOf(el) * 20) / 20 + d * 0.05).toFixed(2)));
+    else a.g = Math.min(3, Math.max(0, +(Math.round(gapOf(el) * 10) / 10 + d * 0.1).toFixed(1)));
+    render();
+    const s = parseFloat(el.style.getPropertyValue('--s'));
+    if (s < s0) toast(`자리가 모자라 글씨가 ${Math.round(s * 100)}%로 작아졌어요.`);
+  }
+  save();
+});
 
 function render() {
   applyTheme();
@@ -812,7 +861,7 @@ function render() {
     const el = document.getElementById(id);
     el.innerHTML = fn();
     const s = fit(el);
-    if (s < 0.84) small.push(`${name} ${Math.round(s * 100)}%`);
+    if (s < 0.84 && !adjOf(id).s) small.push(`${name} ${Math.round(s * 100)}%`);
     if (el.scrollHeight > el.clientHeight + 1) small.push(`${name} 글이 넘쳐 잘림`);
   }
   const w = $('#warn');
@@ -822,6 +871,7 @@ function render() {
   $('#sideLogo').innerHTML = S.brand.mode === 'image' && S.brand.image ? `<span class="lg-img" style="height:34px;background-image:url('${S.brand.image}')"></span>` : markSVG();
   $('#sideName').textContent = `${S.church.name} 주보 만들기`;
   document.title = `${S.church.name} 주보 만들기`;
+  drawAdj();
   const lp = $('#lgPrev'); if (lp) lp.innerHTML = logoHTML();
   scale();
 }
@@ -1523,6 +1573,7 @@ $('#bNext').onclick = async () => {
   if (/^\d+$/.test(S.issue)) S.issue = String(+S.issue + 1);
   S.serve = [...S.serve.slice(1), { g: '섬김이', c: '', m: '' }];
   S.reading = S.reading.map(() => '');
+  S.design.adj = {};   // 글씨 크기·줄 간격은 새 주에 다시 자동으로
   S.mokjang.notes = ''; mjPdf = null;
   buildForm(); render(); save();
   document.querySelector('[data-sec="cover"]').open = true;
