@@ -273,6 +273,12 @@ select { width: 100%; border: 1px solid #d8d1c2; border-radius: 7px; padding: 7p
   .page .panel:first-child::after { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* 글씨 최대한 크게 (2026-12-24): 줄이기 전에 빈 자리부터 씀 — t1 줄 간격, t2 짧은 줄 나란히, t3 한 줄 소식은 제목 옆에 */
+.panel { padding: 9mm 9mm 8mm; }
+.fit.t1 { line-height: 1.42; } .fit.t1 .hd { margin-bottom: .6em; } .fit.t1 .news { margin-bottom: .28em; } .fit.t1 .st { margin-top: .7em; } .fit.t1 .st:first-child { margin-top: 0; } .fit.t1 .sum { margin: .4em 0; }
+.fit.t2 .bd { display: flex; flex-wrap: wrap; column-gap: 1.1em; }
+.fit.t3 .news.one { grid-template-columns: 1.8em auto 1fr; } .fit.t3 .news.one .bd { grid-column: 3; padding-left: .3em; }
 </style>
 </head>
 <body>
@@ -762,8 +768,9 @@ function renderWorship() {
 
 function renderNews() {
   const f = S.fixed, sun = sunday();
-  const news = S.news.filter(n => n.t || n.b).map((n, i) => `<div class="news"><span class="no">${String(i + 1).padStart(2, '0')}</span><div class="tt">${inl(n.t)}</div><div class="bd">${lines(n.b)}</div></div>`).join('');
-  const sv = S.serve;
+  const news = S.news.filter(n => n.t || n.b).map((n, i) => `<div class="news${rows(n.b).length < 2 && String(n.b || '').length < 48 ? ' one' : ''}"><span class="no">${String(i + 1).padStart(2, '0')}</span><div class="tt">${inl(n.t)}</div><div class="bd">${lines(n.b)}</div></div>`).join('');
+  let sv = S.serve;
+  while (sv.length > 2 && !['g', 'c', 'm'].some(k => String(sv[sv.length - 1][k] || '').trim())) sv = sv.slice(0, -1);   // 비어 있는 뒤쪽 주는 안 그림
   const th = sv.map((_, i) => `<th>${md(addDays(sun, i * 7))}</th>`).join('');
   const tr = (lab, k) => `<tr><th>${lab}</th>${sv.map(x => `<td>${esc(x[k]).replace(/\n/g, '<br>')}</td>`).join('')}</tr>`;
   const grp = rows(f.groups).map(l => { const [a, b] = cells(l); return `<div><b>${esc(a)}</b><span>${esc(b || '')}</span></div>`; }).join('');
@@ -780,11 +787,22 @@ function renderNews() {
 
 const PANELS = [['fBack', renderBack, '1면 왼쪽(목장 순서지)'], ['fCover', renderCover, '앞표지'], ['fWorship', renderWorship, '2면 왼쪽(예배안내)'], ['fNews', renderNews, '2면 오른쪽(교회소식)']];
 
-function fit(el) {
-  let s = 1;
-  el.style.setProperty('--s', s);
-  while (el.scrollHeight > el.clientHeight + 1 && s > 0.62) { s = +(s - 0.02).toFixed(2); el.style.setProperty('--s', s); }
-  return s;
+function spread(el) {   // 소식 아래에 남는 자리를 소식 사이 여백으로 나눔 (글씨 크기는 그대로)
+  const n = [...el.querySelectorAll('.news')], g = el.querySelector('.grow');
+  if (!n.length || !g) return;
+  const em = parseFloat(getComputedStyle(el).fontSize), add = Math.min((g.offsetHeight - em * .5) / n.length, em * .9);
+  if (add > 0) n.forEach(x => { x.style.marginBottom = parseFloat(getComputedStyle(x).marginBottom) + add + 'px'; });
+}
+function fit(el) {   // 들어가는 가장 큰 글씨를 찾음. 같은 크기면 덜 빽빽한 모양(t 작은 쪽)
+  const max = { fNews: 1.1, fBack: 1.1, fWorship: 1.1 }[el.id] || 1, modes = { fNews: 3, fBack: 1, fWorship: 1 }[el.id] || 0;
+  for (let s = max; s > 0.61; s = +(s - 0.02).toFixed(2)) {
+    el.style.setProperty('--s', s);
+    for (let t = 0; t <= modes; t++) {
+      for (const k of [1, 2, 3]) el.classList.toggle('t' + k, t >= k);
+      if (el.scrollHeight <= el.clientHeight + 1) { spread(el); return s; }
+    }
+  }
+  return 0.62;
 }
 
 function render() {
